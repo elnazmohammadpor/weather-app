@@ -236,7 +236,7 @@
         });
 
         function getWeather(city) {
-            fetch('http://api.weatherstack.com/current?access_key=' + data[tk] + '&query=' + city)
+            fetch('https://api.weatherstack.com/current?access_key=' + data[tk] + '&query=' + city)
                 .then(res => {
                     if (res.status === 200) return res.json();
                     else throw new Error('Location not found');
@@ -255,5 +255,6 @@
         }
     </script>
 </body>
+
 
 </html>
